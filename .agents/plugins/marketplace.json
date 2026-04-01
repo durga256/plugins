@@ -295,6 +295,17 @@
       "category": "Coding"
     },
     {
+      "name": "shopify",
+      "source": {
+        "source": "local",
+        "path": "./plugins/shopify"
+      },
+      "policy": {
+        "installation": "AVAILABLE"
+      },
+      "category": "Coding"
+    },
+    {
       "name": "test-android-apps",
       "source": {
         "source": "local",

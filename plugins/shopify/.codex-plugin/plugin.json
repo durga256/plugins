@@ -1,0 +1,42 @@
+{
+  "name": "shopify",
+  "version": "0.1.0",
+  "description": "Search Shopify docs, generate and validate GraphQL, Liquid, and UI extension code through the Shopify Dev MCP server.",
+  "author": {
+    "name": "Shopify",
+    "url": "https://shopify.dev/"
+  },
+  "homepage": "https://shopify.dev/docs/apps/build/devmcp",
+  "repository": "https://github.com/Shopify/Shopify-AI-Toolkit",
+  "license": "MIT",
+  "keywords": [
+    "shopify",
+    "mcp",
+    "graphql",
+    "liquid",
+    "storefront",
+    "admin-api",
+    "ecommerce"
+  ],
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Shopify",
+    "shortDescription": "Build on Shopify APIs with live docs and code validation",
+    "longDescription": "Connect to the Shopify Dev MCP server to search Shopify documentation, generate code for the GraphQL Admin API, Storefront API, Functions, and Liquid, and validate components, GraphQL operations, and theme files against live schemas.",
+    "developerName": "Shopify",
+    "category": "Coding",
+    "capabilities": [
+      "Interactive"
+    ],
+    "websiteURL": "https://shopify.dev/",
+    "privacyPolicyURL": "https://www.shopify.com/legal/privacy",
+    "termsOfServiceURL": "https://www.shopify.com/legal/terms",
+    "defaultPrompt": [
+      "Search Shopify docs, generate GraphQL queries, and validate Liquid and UI extension code"
+    ],
+    "logo": "./assets/shopify_glyph.png",
+    "composerIcon": "./assets/shopify_glyph.png",
+    "brandColor": "#008060",
+    "screenshots": []
+  }
+}
